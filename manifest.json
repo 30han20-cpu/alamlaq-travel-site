@@ -1,0 +1,17 @@
+{
+  "name": "العملاق ترافيل — سفر وسياحة",
+  "short_name": "العملاق ترافيل",
+  "description": "تأشيرات شنغن، تذاكر طيران، عمرة وحج، رحلات داخلية، وحجز فنادق في مصر وخارجها.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#0b3a5b",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
