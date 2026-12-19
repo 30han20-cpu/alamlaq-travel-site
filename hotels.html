@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل الفنادق | العملاق ترافيل</title>
+<meta name="description" content="قائمة فنادق ومنتجعات في الغردقة وشرم الشيخ ومرسى علم والعين السخنة والقاهرة والإسكندرية والأقصر وأسوان ودهب والساحل الشمالي. اختار المدينة أو ابحث بالاسم، واسأل عن السعر على واتساب.">
+<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1420" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://alamlaq-travel-site.vercel.app/hotels.html">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="العملاق ترافيل">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="العملاق ترافيل">
+<meta property="og:title" content="كل الفنادق | العملاق ترافيل">
+<meta property="og:description" content="فنادق ومنتجعات في كل مدن مصر. اختار المدينة أو ابحث بالاسم واسأل عن السعر على واتساب.">
+<meta property="og:image" content="https://alamlaq-travel-site.vercel.app/assets/og.jpg">
+<meta property="og:url" content="https://alamlaq-travel-site.vercel.app/hotels.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/hotels.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="العملاق ترافيل — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+          <circle cx="24" cy="24" r="22" fill="currentColor" opacity=".12"/>
+          <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+          <path d="M11 27c6.5-2.5 13-2.5 19.5 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+          <path d="M24 6.5c-6.8 7.6-6.8 27.4 0 35 6.8-7.6 6.8-27.4 0-35Z" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+          <path d="M13.5 31.5 33 15.5l-5.2 12.6-6.3 1.1-1.6 5.3-2.4-3.9-4-.4Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>العملاق ترافيل</strong>
+        <small>سفر وسياحة</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="روابط الموقع">
+      <a href="/#services">الخدمات</a>
+      <a href="/hotels.html" aria-current="page">كل الفنادق</a>
+      <a href="/#request">اطلب خدمتك</a>
+      <a href="/#contact">تواصل</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/201509025388?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener">واتساب</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hotels-hero">
+    <div class="wrap">
+      <p class="eyebrow">فنادق ومنتجعات في مصر</p>
+      <h1>كل الفنادق اللي بنحجزها</h1>
+      <p class="lead">اختار المدينة أو ابحث باسم الفندق، وابعتلنا التواريخ على واتساب وهنرجعلك بالعرض المتاح والسعر.</p>
+    </div>
+  </section>
+
+  <section class="wrap hotels-page" aria-labelledby="listTitle">
+    <div class="hotels-tools">
+      <label class="search-field">
+        <span class="visually-hidden">ابحث باسم الفندق</span>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+        <input type="search" id="hotelSearch" placeholder="ابحث باسم الفندق…" autocomplete="off" enterkeyhint="search">
+      </label>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+    </div>
+    <div class="city-chips" id="cityChips" role="group" aria-label="فلتر المدينة"></div>
+    <h2 class="visually-hidden" id="listTitle">قائمة الفنادق</h2>
+    <div class="grid hotels-grid hotels-page-grid" id="hotelGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>مفيش فندق بالاسم ده في المدينة المختارة. جرّب اسم تاني أو اختار «كل المدن».</p>
+    <p class="hotels-note">الأسعار بتختلف حسب الموسم والتواريخ وعدد الأفراد، عشان كده بنبعتلك العرض المتاح وقت الطلب.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>العملاق ترافيل</strong>
+      <span>سفر وسياحة · تأشيرات، طيران، فنادق، عمرة وحج</span>
+    </div>
+    <nav class="footer-nav" aria-label="روابط الفوتر">
+      <a href="/#services">الخدمات</a>
+      <a href="/hotels.html">كل الفنادق</a>
+      <a href="/#request">اطلب خدمتك</a>
+      <a href="/#contact">تواصل</a>
+    </nav>
+    <p class="copy">© <span id="year">2026</span> العملاق ترافيل</p>
+  </div>
+</footer>
+<script src="/hotels.js" defer></script>
+</body>
+</html>
