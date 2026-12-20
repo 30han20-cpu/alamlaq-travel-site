@@ -41,6 +41,24 @@
     return lines.join('\n');
   }
 
+  // لو المستخدم جاي من صفحة الفنادق بزرار «احجز الآن»
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    var hotelName = qs.get('hotel');
+    if (hotelName && serviceEl) {
+      var cityName = qs.get('city') || '';
+      serviceEl.value = 'حجز فنادق';
+      if (detailsEl) {
+        detailsEl.value = 'عايز أحجز في فندق: ' + hotelName + (cityName ? ' - ' + cityName : '') + '\nالتواريخ: ';
+      }
+      var target = document.getElementById('request');
+      window.setTimeout(function () {
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (nameEl) nameEl.focus({ preventScroll: true });
+      }, 250);
+    }
+  } catch (e) {}
+
   document.querySelectorAll('[data-service]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (serviceEl) serviceEl.value = btn.getAttribute('data-service');
