@@ -60,11 +60,9 @@
     }
 
     var cta = document.createElement('a');
-    cta.className = 'btn btn-ghost btn-sm hotel-cta';
-    cta.href = waLink(h);
-    cta.target = '_blank';
-    cta.rel = 'noopener';
-    cta.textContent = 'اسأل عن السعر';
+    cta.className = 'btn btn-primary btn-sm hotel-cta';
+    cta.href = '/?hotel=' + encodeURIComponent(h.ar) + '&city=' + encodeURIComponent(cityAr[h.city] || '') + '#request';
+    cta.textContent = 'احجز الآن';
     body.appendChild(cta);
 
     art.appendChild(media);
