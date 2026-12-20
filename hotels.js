@@ -47,8 +47,9 @@
     if (h.price_from || h.price_to) {
       var price = document.createElement('p');
       price.className = 'hotel-price';
-      var from = h.price_from ? 'من ' + h.price_from : '';
-      var to = h.price_to ? ' لـ ' + h.price_to : '';
+      var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
+      var from = h.price_from ? 'من ' + fmt(h.price_from) + ' جنيه' : '';
+      var to = h.price_to ? ' لـ ' + fmt(h.price_to) + ' جنيه' : '';
       price.textContent = (from + to).trim() + (h.price_note ? ' ' : '');
       if (h.price_note) {
         var note = document.createElement('small');
