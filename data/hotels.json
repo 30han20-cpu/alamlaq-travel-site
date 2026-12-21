@@ -1292,6 +1292,72 @@
    "price_from": null,
    "price_to": null,
    "price_note": null
+  },
+  {
+   "id": "jaz-sharm-dreams",
+   "ar": "جاز شرم دريمز",
+   "en": "Jaz Sharm Dreams",
+   "city": "sharm",
+   "img": "assets/hotels-page/jaz-sharm-dreams.webp",
+   "src_url": "",
+   "price_from": 9200,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "jaz-fayrouz",
+   "ar": "جاز فيروز",
+   "en": "Jaz Fayrouz",
+   "city": "sharm",
+   "img": "assets/hotels-page/jaz-fayrouz.webp",
+   "src_url": "",
+   "price_from": 11100,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "stella-di-mare-sea-club",
+   "ar": "ستيلا دي ماري سي كلوب",
+   "en": "Stella Di Mare Sea Club",
+   "city": "sokhna",
+   "img": "assets/hotels-page/stella-di-mare-sea-club.webp",
+   "src_url": "",
+   "price_from": 3700,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "charmillion-club-resort",
+   "ar": "شارمليون كلوب ريزورت",
+   "en": "Charmillion Club Resort",
+   "city": "sharm",
+   "img": "assets/hotels-page/charmillion-club-resort.webp",
+   "src_url": "",
+   "price_from": 10600,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "charmillion-club-aqua-park",
+   "ar": "شارمليون كلوب أكوا بارك",
+   "en": "Charmillion Club Aqua Park",
+   "city": "sharm",
+   "img": "assets/hotels-page/charmillion-club-aqua-park.webp",
+   "src_url": "",
+   "price_from": 10600,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "tropitel-dahab-oasis",
+   "ar": "تروبيتل دهب أوازيس",
+   "en": "Tropitel Dahab Oasis",
+   "city": "dahab",
+   "img": "assets/hotels-page/tropitel-dahab-oasis.webp",
+   "src_url": "",
+   "price_from": 4700,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   }
  ]
 }
