@@ -1,0 +1,17 @@
+.schengen-hero{padding:2.2rem 0 1rem;background:linear-gradient(180deg,var(--brand-soft),transparent)}
+.schengen-hero h1{margin:.35rem 0 .5rem;font-size:clamp(1.6rem,4.4vw,2.3rem)}
+.schengen-hero .lead{margin:0;max-width:62ch;color:var(--muted)}
+.schengen-tips{margin:1rem 0 0;padding-inline-start:1.2rem;color:var(--muted);font-size:.92rem}
+.schengen-tips li{margin:.25rem 0}
+.schengen-page{padding-bottom:3rem}
+.schengen-form{padding:1.2rem}
+.schengen-form fieldset{border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1rem .6rem;margin:0 0 1rem}
+.schengen-form legend{padding:0 .5rem;font-weight:700;color:var(--accent-strong)}
+.grid-2{display:grid;gap:.8rem;grid-template-columns:1fr}
+@media(min-width:640px){.grid-2{grid-template-columns:1fr 1fr}.field.wide{grid-column:1/-1}}
+.schengen-form .field{display:flex;flex-direction:column;gap:.35rem}
+.schengen-form label{font-size:.9rem;color:var(--muted)}
+.schengen-form input,.schengen-form select{font:inherit;padding:.6rem .7rem;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+.schengen-form input:focus,.schengen-form select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.schengen-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+.form-status{margin:.6rem 0 0;color:var(--accent-strong);font-size:.92rem;min-height:1.2em}
