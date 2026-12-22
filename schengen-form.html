@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>املأ نموذج الشنغن | العملاق ترافيل</title>
@@ -67,6 +67,24 @@
   </section>
 
   <section class="wrap schengen-page">
+    <div class="card passport-read" id="passportRead">
+      <h2>اقرأ بيانات الجواز تلقائيًا (اختياري)</h2>
+      <p class="note">صورة الجواز بتتقرأ على جهازك — مش بتترفع ولا بتتبعت لأي سيرفر. اللي بيتقرأ بيتحط في الفورم، وكل خانة بتفضل قابلة للتعديل.</p>
+      <div class="passport-actions">
+        <input type="file" id="passportImage" accept="image/*" aria-label="صورة صفحة بيانات الجواز">
+        <button type="button" id="readPassportBtn" class="btn btn-primary btn-sm">اقرأ صورة الجواز</button>
+      </div>
+      <details class="mrz-manual">
+        <summary>أو الصق سطري الـMRZ بنفسك</summary>
+        <label for="mrzInput" class="sr-only">سطور الـMRZ</label>
+        <textarea id="mrzInput" rows="3" dir="ltr" placeholder="P&lt;EGPMOHAMED&lt;&lt;ALI&lt;MOHAMED&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+A123456785EGY0010155M3001014&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;02"></textarea>
+        <button type="button" id="parseMrzBtn" class="btn btn-ghost btn-sm">استخرج من الـMRZ</button>
+      </details>
+      <p id="mrzStatus" class="note mrz-status" role="status" aria-live="polite"></p>
+    </div>
+
+    <p class="autofill-notice" id="autofillNotice" hidden>راجع البيانات المستخرجة قبل الطباعة — أي خانة تقدر تعدّلها باليد.</p>
     <form id="schengenForm" class="card schengen-form" novalidate>
       <fieldset>
         <legend>١. بياناتك الشخصية</legend>
@@ -163,6 +181,7 @@
   </div>
 </footer>
 <script src="/assets/vendor/pdf-lib.min.js" defer></script>
-<script src="/schengen.js" defer></script>
+<script src="/mrz.js" defer></script>
+  <script src="/schengen.js" defer></script>
 </body>
 </html>
