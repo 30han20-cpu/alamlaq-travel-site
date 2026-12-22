@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة متابعة النماذج — العملاق ترافيل</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/dashboard.css">
+</head>
+<body class="dash-body">
+
+<header class="dash-top">
+  <div class="wrap dash-top-inner">
+    <div class="dash-brand">
+      <strong>العملاق ترافيل</strong>
+      <span>لوحة متابعة استخدام النماذج</span>
+    </div>
+    <div class="dash-actions" id="topActions" hidden>
+      <span class="dash-updated" id="updated">—</span>
+      <button type="button" class="dash-btn" id="refreshBtn">تحديث</button>
+      <button type="button" class="dash-btn dash-btn-ghost" id="logoutBtn">خروج</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap dash-main">
+
+  <!-- شاشة الدخول -->
+  <section class="dash-login" id="loginView">
+    <h1>لوحة متابعة النماذج</h1>
+    <p class="dash-sub">ادخل بكلمة السر عشان تشوف كام واحد فتح النماذج، وكام واحد كمّل، ومين كتب اسمه.</p>
+    <form id="loginForm" autocomplete="off">
+      <label for="pw">كلمة السر</label>
+      <div class="dash-login-row">
+        <input id="pw" name="pw" type="password" required placeholder="••••••••" autocomplete="current-password">
+        <button type="submit" id="loginBtn">دخول</button>
+      </div>
+      <p class="dash-err" id="loginError" hidden>كلمة السر غلط. جرّب تاني.</p>
+    </form>
+  </section>
+
+  <!-- اللوحة -->
+  <section id="dashView" hidden>
+    <div class="dash-cards" id="cards"></div>
+
+    <div class="dash-grid">
+      <div class="dash-panel">
+        <h2>حسب الدولة</h2>
+        <div class="dash-table-wrap">
+          <table class="dash-table" id="countryTable">
+            <thead>
+              <tr><th>الدولة</th><th>فتح</th><th>كمّل</th><th>نسبة الإكمال</th><th>بالجواز</th><th>آخر نشاط</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="dash-empty" id="countryEmpty" hidden>لسه مفيش بيانات.</p>
+      </div>
+
+      <div class="dash-panel">
+        <h2>طريقة الملء</h2>
+        <div id="methodBox" class="dash-methods"></div>
+      </div>
+    </div>
+
+    <div class="dash-panel">
+      <div class="dash-panel-head">
+        <h2>الأسماء والتواريخ <span class="dash-count" id="fillCount"></span></h2>
+        <div class="dash-tools">
+          <input id="search" type="search" placeholder="دوّر باسم أو دولة">
+          <button type="button" class="dash-btn" id="csvBtn">تنزيل CSV</button>
+        </div>
+      </div>
+      <div class="dash-table-wrap">
+        <table class="dash-table" id="fillsTable">
+          <thead>
+            <tr><th>#</th><th>الاسم</th><th>الدولة</th><th>الطريقة</th><th>التاريخ والوقت</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="dash-empty" id="fillsEmpty" hidden>لسه محدش كمّل نموذج.</p>
+    </div>
+  </section>
+
+</main>
+
+<script src="/dashboard.js" defer></script>
+</body>
+</html>
