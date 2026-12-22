@@ -30,13 +30,13 @@
     dk: 'الدنمارك',
     no: 'النرويج',
     fi: 'فنلندا',
-    schengen: 'شنغن — النموذج العام'
   };
 
+  // بنسجّل على صفحات النماذج بس (زي sweden-form.html)، مش على صفحة اختيار الدولة
   var path = location.pathname;
   var m = path.match(/\/([a-z]{2})-form\.html$/i);
-  var code = m ? m[1].toLowerCase() : (/schengen-form\.html$/i.test(path) ? 'schengen' : null);
-  if (!code) return;
+  var code = m ? m[1].toLowerCase() : null;
+  if (!code || code === 'sc') return;
 
   function sessionId() {
     try {
