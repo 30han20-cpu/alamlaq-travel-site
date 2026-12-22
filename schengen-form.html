@@ -67,6 +67,37 @@
   </section>
 
   <section class="wrap schengen-page">
+    <div class="card country-picker" id="countryPicker">
+      <h2>١. اختار الدولة</h2>
+      <p class="note">اختار الدولة اللي هتقدم عليها، وبعدها يظهر نموذجها.</p>
+      <div class="country-grid">
+        <button type="button" class="country-btn" data-code="se" data-flag="/assets/flags/1f1f8-1f1ea.svg" data-name="السويد" data-en="Sweden"><img class="flag-img" alt="" loading="lazy"><span class="cname">السويد</span><span class="cen">Sweden</span></button>
+        <button type="button" class="country-btn" data-code="hu" data-flag="/assets/flags/1f1ed-1f1fa.svg" data-name="المجر" data-en="Hungary"><img class="flag-img" alt="" loading="lazy"><span class="cname">المجر</span><span class="cen">Hungary</span></button>
+        <button type="button" class="country-btn" data-code="at" data-flag="/assets/flags/1f1e6-1f1f9.svg" data-name="النمسا" data-en="Austria"><img class="flag-img" alt="" loading="lazy"><span class="cname">النمسا</span><span class="cen">Austria</span></button>
+        <button type="button" class="country-btn" data-code="gr" data-flag="/assets/flags/1f1ec-1f1f7.svg" data-name="اليونان" data-en="Greece"><img class="flag-img" alt="" loading="lazy"><span class="cname">اليونان</span><span class="cen">Greece</span></button>
+        <button type="button" class="country-btn" data-code="it" data-flag="/assets/flags/1f1ee-1f1f9.svg" data-name="إيطاليا" data-en="Italy"><img class="flag-img" alt="" loading="lazy"><span class="cname">إيطاليا</span><span class="cen">Italy</span></button>
+        <button type="button" class="country-btn" data-code="sk" data-flag="/assets/flags/1f1f8-1f1f0.svg" data-name="سلوفاكيا" data-en="Slovakia"><img class="flag-img" alt="" loading="lazy"><span class="cname">سلوفاكيا</span><span class="cen">Slovakia</span></button>
+        <button type="button" class="country-btn" data-code="ch" data-flag="/assets/flags/1f1e8-1f1ed.svg" data-name="سويسرا" data-en="Switzerland"><img class="flag-img" alt="" loading="lazy"><span class="cname">سويسرا</span><span class="cen">Switzerland</span></button>
+        <button type="button" class="country-btn" data-code="hr" data-flag="/assets/flags/1f1ed-1f1f7.svg" data-name="كرواتيا" data-en="Croatia"><img class="flag-img" alt="" loading="lazy"><span class="cname">كرواتيا</span><span class="cen">Croatia</span></button>
+      </div>
+      <p class="note picker-hint" id="pickerHint"></p>
+    </div>
+
+    <div id="countryPanel" hidden>
+      <div class="card country-head">
+        <img class="flag-img flag-lg" id="panelFlag" alt="" loading="lazy">
+        <div class="country-head-text">
+          <h2 id="panelName">—</h2>
+          <p class="note" id="panelNote"></p>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="changeCountry">تغيير الدولة</button>
+      </div>
+      <div class="card soon-box" id="soonBox" hidden>
+        <p><strong id="soonTitle">النموذج قريب</strong></p>
+        <p class="note">نموذج الدولة دي لسه مش جاهز على الموقع. لو محتاج تقدم عليه دلوقتي، كلمنا على واتساب وهنساعدك في الأوراق.</p>
+        <a class="btn btn-primary btn-sm" href="https://wa.me/201509025388" target="_blank" rel="noopener">كلمنا على واتساب</a>
+      </div>
+      <div id="formWrap" hidden>
     <div class="card passport-read" id="passportRead">
       <h2>اقرأ بيانات الجواز تلقائيًا (اختياري)</h2>
       <p class="note">صورة الجواز بتتقرأ على جهازك — مش بتترفع ولا بتتبعت لأي سيرفر. اللي بيتقرأ بيتحط في الفورم، وكل خانة بتفضل قابلة للتعديل.</p>
@@ -162,6 +193,8 @@ A123456785EGY0010155M3001014&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
       <p class="form-status" id="formStatus" aria-live="polite"></p>
       <p class="note">بياناتك بتتطبع على جهازك ومش بتتبعت لأي سيرفر. النموذج الرسمي 5 صفحات — راجعه قبل التقديم، والتوقيع في آخر صفحة يدوي.</p>
     </form>
+      </div>
+    </div>
   </section>
 </main>
 
@@ -181,7 +214,8 @@ A123456785EGY0010155M3001014&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
   </div>
 </footer>
 <script src="/assets/vendor/pdf-lib.min.js" defer></script>
-<script src="/mrz.js" defer></script>
+<script src="/country.js" defer></script>
+  <script src="/mrz.js" defer></script>
   <script src="/schengen.js" defer></script>
 </body>
 </html>

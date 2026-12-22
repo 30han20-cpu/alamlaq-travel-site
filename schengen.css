@@ -31,3 +31,24 @@
 input.autofilled, select.autofilled { background: #fff8dd; box-shadow: inset 0 0 0 1px #e3c766; }
 .autofill-notice { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; background: #fff4d6; border: 1px solid #e3c766; font-size: .9rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* اختيار الدولة */
+.country-picker { margin-bottom: 18px; }
+.country-picker h2 { font-size: 1.05rem; margin: 0 0 6px; }
+.country-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+@media (min-width: 720px) { .country-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.country-btn { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 8px; border-radius: 14px;
+  border: 1px solid var(--line, #dcd6c8); background: var(--card, #fff); cursor: pointer; font-family: inherit; transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease; }
+.country-btn:hover, .country-btn:focus-visible { border-color: var(--brand, #1b4b5a); box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-1px); }
+.country-btn .flag { font-size: 1.9rem; line-height: 1; }
+.country-btn .cname { font-weight: 700; font-size: .98rem; }
+.country-btn .cen { font-size: .76rem; opacity: .65; direction: ltr; }
+.picker-hint:empty { display: none; }
+.country-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.country-head-text { flex: 1 1 auto; min-width: 0; }
+.country-head-text h2 { font-size: 1.1rem; margin: 0 0 2px; }
+.flag-lg { font-size: 2.2rem; line-height: 1; }
+.soon-box { margin-bottom: 18px; }
+.soon-box p { margin: 0 0 8px; }
+.flag-img { width: 42px; height: 42px; display: block; }
+.flag-img.flag-lg { width: 54px; height: 54px; }
