@@ -9,34 +9,35 @@
   var SUPABASE_URL = 'https://rdayrbnpeoariyogdynz.supabase.co';
   var SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJkYXlyYm5wZW9hcml5b2dkeW56Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0OTk4NDksImV4cCI6MjExMzA3NTg0OX0.l9iX2MdjEUNN8ckff1oxCL1tFGKJ8CJq5DQUNNX4F7U';
 
-  // أكواد الدول → الاسم بالعربي
-  var NAMES = {
-    se: 'السويد',
-    hu: 'المجر',
-    at: 'أوستريا',
-    sk: 'سلوفاكيا',
-    ch: 'سويسرا',
-    hr: 'كرواتيا',
-    gr: 'اليونان',
-    it: 'إيطاليا',
-    pt: 'البرتغال',
-    es: 'إسبانيا',
-    fr: 'فرنسا',
-    de: 'ألمانيا',
-    nl: 'هولندا',
-    be: 'بلجيكا',
-    cz: 'التشيك',
-    pl: 'بولندا',
-    dk: 'الدنمارك',
-    no: 'النرويج',
-    fi: 'فنلندا',
+  // صفحات النماذج → [كود الدولة, الاسم بالعربي]
+  var PAGES = {
+    sweden:      ['se', 'السويد'],
+    hungary:     ['hu', 'المجر'],
+    austria:     ['at', 'أوستريا'],
+    switzerland: ['ch', 'سويسرا'],
+    slovakia:    ['sk', 'سلوفاكيا'],
+    croatia:     ['hr', 'كرواتيا'],
+    greece:      ['gr', 'اليونان'],
+    italy:       ['it', 'إيطاليا'],
+    portugal:    ['pt', 'البرتغال'],
+    spain:       ['es', 'إسبانيا'],
+    france:      ['fr', 'فرنسا'],
+    germany:     ['de', 'ألمانيا'],
+    netherlands: ['nl', 'هولندا'],
+    belgium:     ['be', 'بلجيكا'],
+    'czech-republic': ['cz', 'التشيك'],
+    poland:      ['pl', 'بولندا'],
+    denmark:     ['dk', 'الدنمارك'],
+    norway:      ['no', 'النرويج'],
+    finland:     ['fi', 'فنلندا']
   };
 
-  // بنسجّل على صفحات النماذج بس (زي sweden-form.html)، مش على صفحة اختيار الدولة
-  var path = location.pathname;
-  var m = path.match(/\/([a-z]{2})-form\.html$/i);
-  var code = m ? m[1].toLowerCase() : null;
-  if (!code || code === 'sc') return;
+  // بنسجّل على صفحات النماذج بس، مش على صفحة اختيار الدولة
+  var m = location.pathname.match(/\/([a-z-]+)-form\.html$/i);
+  var page = m ? PAGES[m[1].toLowerCase()] : null;
+  if (!page) return;
+  var code = page[0];
+  var countryName = page[1];
 
   function sessionId() {
     try {
@@ -79,7 +80,7 @@
   function track(kind, name, method) {
     rpc('alamlaq_form_track', {
       p_country: code,
-      p_country_name: NAMES[code] || code,
+      p_country_name: countryName,
       p_kind: kind,
       p_name: name || null,
       p_method: method || null,
