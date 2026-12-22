@@ -7,7 +7,7 @@
 .dash-brand strong{font-size:1.05rem;color:var(--brand)}
 .dash-brand span{font-size:.85rem;color:var(--muted)}
 .dash-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.dash-updated{font-size:.8rem;color:var(--muted)}
+.dash-updated{font-size:.8rem;color:var(--muted);direction:ltr;unicode-bidi:isolate;display:inline-block}
 
 .dash-main{padding-block:26px 60px}
 
@@ -62,7 +62,7 @@ button{font-family:var(--font);cursor:pointer}
 .dash-table tr:last-child td{border-bottom:0}
 .dash-table tbody tr:hover{background:var(--surface-2)}
 .dash-name{font-weight:600;letter-spacing:.2px}
-.dash-mono{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-size:.85rem}
+.dash-mono{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-size:.85rem;direction:ltr;unicode-bidi:isolate;text-align:right}
 .dash-pill{display:inline-block;font-size:.75rem;font-weight:600;border-radius:999px;padding:2px 9px;border:1px solid var(--border);background:var(--surface-2);color:var(--muted)}
 .dash-pill.mrz{border-color:#9ec9a8;background:rgba(60,140,80,.12);color:#2e7d4f}
 .dash-pill.manual{border-color:#d8c08e;background:rgba(169,118,31,.12);color:var(--accent-strong)}
