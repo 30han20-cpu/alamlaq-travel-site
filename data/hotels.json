@@ -1358,6 +1358,72 @@
    "price_from": 4700,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "sindbad-club-aqua-park",
+   "ar": "سندباد كلوب أكوا بارك",
+   "en": "Sindbad Club Aqua Park",
+   "city": "hurghada",
+   "src_url": "https://sindbadclub.com/",
+   "price_from": 7900,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم",
+   "img": "assets/hotels-page/sindbad-club-aqua-park.webp"
+  },
+  {
+   "id": "sunny-days-el-palacio",
+   "ar": "صني دايز البلاسيو",
+   "en": "Sunny Days El Palacio Resort & Spa",
+   "city": "hurghada",
+   "src_url": "https://sunnydaysegypt.com/el-palacio-resort-spa/",
+   "price_from": 6950,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم",
+   "img": "assets/hotels-page/sunny-days-el-palacio.webp"
+  },
+  {
+   "id": "royal-lagoons-aqua-park",
+   "ar": "رويال لاجونز أكوا بارك",
+   "en": "Royal Lagoons Aqua Park Resort & Spa",
+   "city": "hurghada",
+   "src_url": "https://royallagoonsresort.com/",
+   "price_from": 5700,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم",
+   "img": "assets/hotels-page/royal-lagoons-aqua-park.webp"
+  },
+  {
+   "id": "sunny-days-mirette-family",
+   "ar": "صني دايز ميريت فاميلي",
+   "en": "Sunny Days Mirette Family Resort",
+   "city": "hurghada",
+   "src_url": "https://sunnydaysegypt.com/mirrette/",
+   "price_from": 6050,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم",
+   "img": "assets/hotels-page/sunny-days-mirette-family.webp"
+  },
+  {
+   "id": "giftun-azur-resort",
+   "ar": "جفتون أزور",
+   "en": "Giftun Azur Resort",
+   "city": "hurghada",
+   "src_url": "https://www.azurhospitality.com/hurghada/giftun-azur-resort/",
+   "price_from": 6400,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم",
+   "img": "assets/hotels-page/giftun-azur-resort.webp"
+  },
+  {
+   "id": "cleopatra-luxury-resort-makadi",
+   "ar": "كليوباترا لاكشري ريزورت مكادي",
+   "en": "Cleopatra Luxury Resort Makadi Bay",
+   "city": "hurghada",
+   "src_url": "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-makadi-bay/",
+   "price_from": null,
+   "price_to": null,
+   "price_note": null,
+   "img": "assets/hotels-page/cleopatra-luxury-resort-makadi.webp"
   }
  ]
 }
