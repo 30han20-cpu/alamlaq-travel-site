@@ -40,6 +40,10 @@
   .hint{font-size:.82rem;color:#8a8577;margin:.3rem 0 0}
   .err{color:#a8321e;font-size:.85rem;margin:.3rem 0 0}
   .doc-note{font-size:.82rem;color:#8a8577;margin:.6rem 0 0}
+  .visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .file-pick{cursor:pointer}
+  .file-name{font-size:.82rem;color:#8a8577;direction:ltr;text-align:start;display:inline-flex;align-items:center;min-width:8rem}
+  .file-name.has-file{color:var(--accent-strong,#1d4e89);font-weight:600}
 </style>
 </head>
 <body>
@@ -91,7 +95,9 @@
       <h2>اقرأ بيانات الجواز تلقائيًا (اختياري)</h2>
       <p class="note">صورة الجواز بتتقرأ على جهازك — مش بتترفع ولا بتتبعت لأي سيرفر. اللي بيتقرأ بيتحط في الفورم، وكل خانة بتفضل قابلة للتعديل.</p>
       <div class="passport-actions">
-        <input type="file" id="passportImage" accept="image/*" aria-label="صورة صفحة بيانات الجواز">
+        <input type="file" id="passportImage" accept="image/*" class="visually-hidden" aria-label="صورة صفحة بيانات الجواز">
+        <label for="passportImage" class="btn btn-ghost btn-sm file-pick">اختار صورة الجواز</label>
+        <span class="file-name" id="passportFileName" aria-live="polite">مفيش صورة مختارة</span>
         <button type="button" id="readPassportBtn" class="btn btn-primary btn-sm">اقرأ صورة الجواز</button>
       </div>
       <details class="mrz-manual">

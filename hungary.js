@@ -249,6 +249,13 @@
       });
     });
 
+    var pickEl = $('passportImage'), pickName = $('passportFileName');
+    if (pickEl && pickName) pickEl.addEventListener('change', function () {
+      var f = pickEl.files && pickEl.files[0];
+      pickName.textContent = f ? f.name : 'مفيش صورة مختارة';
+      pickName.classList.toggle('has-file', !!f);
+    });
+
     DATES.forEach(function (id) {
       var el = $(id);
       if (!el) return;
