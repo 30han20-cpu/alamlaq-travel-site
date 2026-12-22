@@ -105,7 +105,7 @@
   function render() {
     var d = state.data || {};
     var t = d.totals || {};
-    $('updated').textContent = d.generated_at ? 'آخر تحديث ' + d.generated_at : '';
+    $('updated').textContent = d.generated_at || '—';
 
     $('cards').innerHTML = [
       card(t.fills, 'كمّل النموذج', 'إجمالي', true),
