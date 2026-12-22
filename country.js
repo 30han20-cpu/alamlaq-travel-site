@@ -5,7 +5,7 @@
   // صفحات النماذج الرسمية لكل دولة — الباقي بيتضاف هنا لما يجهز:
   // hu: '/hungary-form.html', at: '/austria-form.html', gr: '/greece-form.html',
   // it: '/italy-form.html', sk: '/slovakia-form.html', ch: '/switzerland-form.html', hr: '/croatia-form.html'
-  var PAGES = { se: '/sweden-form.html' };
+  var PAGES = { se: '/sweden-form.html', hu: '/hungary-form.html' };
 
   var picker = document.getElementById('countryPicker');
   var soonBox = document.getElementById('soonBox');
