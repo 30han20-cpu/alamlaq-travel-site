@@ -42,7 +42,7 @@
   // لو فيه صفحة رسمية للدولة على الموقع، الكارت يودّي عليها
   function checkPages() {
     Object.keys(PAGES).forEach(function (code) {
-      fetch(PAGES[code], { method: 'HEAD' }).then(function (r) {
+      fetch(PAGES[code], { method: 'GET', cache: 'no-store' }).then(function (r) {
         if (!r.ok) return;
         var btn = document.querySelector('.country-btn[data-code="' + code + '"]');
         if (btn) { btn.dataset.href = PAGES[code]; btn.classList.add('has-page'); }
