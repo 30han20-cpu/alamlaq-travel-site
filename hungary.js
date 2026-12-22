@@ -155,7 +155,7 @@
         function tick(c) {
           if (!c) return;
           var pg = pages[c[0] - 1];
-          var cx = c[1], cy = PAGE_H - c[2], s = 2.4;
+          var cx = c[1], cy = PAGE_H - c[2], s = 2.2;
           pg.drawLine({ start: { x: cx - s, y: cy - s }, end: { x: cx + s, y: cy + s }, thickness: 1.15, color: color });
           pg.drawLine({ start: { x: cx - s, y: cy + s }, end: { x: cx + s, y: cy - s }, thickness: 1.15, color: color });
         }
