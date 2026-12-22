@@ -1,51 +1,39 @@
-/* اختيار الدولة قبل النموذج */
+/* اختيار الدولة — الصفحة دي اختيار بس، وكل دولة ليها صفحة نموذجها */
 (function () {
   'use strict';
-  var READY = { se: true };        // نماذج شغالة جوه الصفحة دي
-  // صفحات النماذج الرسمية لكل دولة — كل دولة صفحتها، والباقي بيتضاف هنا لما يجهز:
+
+  // صفحات النماذج الرسمية لكل دولة — الباقي بيتضاف هنا لما يجهز:
   // hu: '/hungary-form.html', at: '/austria-form.html', gr: '/greece-form.html',
   // it: '/italy-form.html', sk: '/slovakia-form.html', ch: '/switzerland-form.html', hr: '/croatia-form.html'
   var PAGES = { se: '/sweden-form.html' };
 
   var picker = document.getElementById('countryPicker');
-  var panel = document.getElementById('countryPanel');
-  var formWrap = document.getElementById('formWrap');
   var soonBox = document.getElementById('soonBox');
-  var panelFlag = document.getElementById('panelFlag');
-  var panelName = document.getElementById('panelName');
-  var panelNote = document.getElementById('panelNote');
   var soonTitle = document.getElementById('soonTitle');
-  var hint = document.getElementById('pickerHint');
-  var current = null;
+  var back = document.getElementById('changeCountry');
 
-  function show(code, name, en, flagSrc) {
-    current = code;
-    panelFlag.src = flagSrc;
-    panelFlag.alt = 'علم ' + name;
-    panelName.textContent = 'نموذج ' + name + ' — ' + en;
-    var ready = !!READY[code];
-    if (ready) {
-      panelNote.textContent = 'النموذج الرسمي الموحّد لتأشيرة شنغن. املأ بياناتك وهنطلعلك PDF مطبوع بنفس النموذج.';
-      soonTitle.textContent = '';
-    } else {
-      panelNote.textContent = 'قريب';
-      soonTitle.textContent = 'نموذج ' + name + ' قريب';
-    }
-    formWrap.hidden = !ready;
-    soonBox.hidden = ready;
-    picker.hidden = true;
-    panel.hidden = false;
-    if (hint) hint.textContent = '';
+  function showSoon(name) {
+    if (soonTitle) soonTitle.textContent = 'نموذج ' + name + ' قريب';
+    if (soonBox) soonBox.hidden = false;
+    if (back) back.hidden = false;
+    if (picker) picker.hidden = true;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  // لو فيه صفحة رسمية للدولة على الموقع، الكارت يودّي عليها
+  function showPicker() {
+    if (picker) picker.hidden = false;
+    if (soonBox) soonBox.hidden = true;
+    if (back) back.hidden = true;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // لو صفحة الدولة موجودة على الموقع، الكارت يودّي عليها
   function checkPages() {
     Object.keys(PAGES).forEach(function (code) {
       fetch(PAGES[code], { method: 'GET', cache: 'no-store' }).then(function (r) {
         if (!r.ok) return;
         var btn = document.querySelector('.country-btn[data-code="' + code + '"]');
-        if (btn) { btn.dataset.href = PAGES[code]; btn.classList.add('has-page'); }
+        if (btn) btn.dataset.href = PAGES[code];
       }).catch(function () {});
     });
   }
@@ -55,19 +43,11 @@
     if (img) img.src = btn.dataset.flag;
     btn.addEventListener('click', function () {
       if (btn.dataset.href) { window.location.href = btn.dataset.href; return; }
-      show(btn.dataset.code, btn.dataset.name, btn.dataset.en, btn.dataset.flag);
+      showSoon(btn.dataset.name);
     });
   });
 
+  if (back) back.addEventListener('click', showPicker);
+
   checkPages();
-
-  var change = document.getElementById('changeCountry');
-  if (change) change.addEventListener('click', function () {
-    panel.hidden = true;
-    picker.hidden = false;
-    current = null;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  window.countryPicker = { current: function () { return current; } };
 })();
