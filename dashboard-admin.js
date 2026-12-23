@@ -8,6 +8,8 @@
   var offers = [];
   var editingId = 0;
   var loaded = false;
+  var armNotify = 0;
+  var armDelete = 0;
 
   function getToken() {
     try { return sessionStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; }
@@ -59,8 +61,15 @@
     var link = $('pushUrl').value.trim() || '/';
     var status = $('pushStatus');
     if (!title || !body) { status.textContent = 'اكتب العنوان والنص الأول.'; return; }
-    if (!confirm('هيبعت إشعار لكل المشتركين (' + ($('pushCount').textContent || '') + '). متأكد؟')) return;
     var btn = $('pushSendBtn');
+    if (Date.now() > armNotify) {
+      armNotify = Date.now() + 6000;
+      btn.textContent = 'متأكد؟ اضغط تاني للإرسال لكل المشتركين';
+      setTimeout(function () { if (Date.now() > armNotify - 1) { armNotify = 0; btn.textContent = 'ابعت لكل المشتركين'; } }, 6100);
+      return;
+    }
+    armNotify = 0;
+    btn.textContent = 'ابعت لكل المشتركين';
     btn.disabled = true;
     status.textContent = 'ببعت…';
     api('/api/push-send', { method: 'POST', body: JSON.stringify({ token: token, title: title, body: body, url: link, kind: 'manual' }) })
@@ -165,13 +174,19 @@
     var title = $('offerTitle').value.trim();
     var err = $('offerErr');
     if (!title) { err.textContent = 'اكتب عنوان للعرض.'; err.hidden = false; return; }
+    if (notify && $('offerVisible').checked === false) $('offerVisible').checked = true;
     var visible = $('offerVisible').checked;
-    if (notify && !visible) {
-      if (!confirm('العرض مخفي — عايز أظهره وأنشر الإشعار؟')) return;
-      visible = true;
-    }
-    if (notify && !confirm('هينشر العرض ويبعت إشعار لكل المشتركين. تمام؟')) return;
     var btn = notify ? $('offerSaveNotifyBtn') : $('offerSaveBtn');
+    if (notify && Date.now() > armNotify) {
+      armNotify = Date.now() + 6000;
+      btn.textContent = 'متأكد؟ اضغط تاني للنشر والإرسال';
+      setTimeout(function () {
+        if (Date.now() > armNotify - 1) { armNotify = 0; $('offerSaveNotifyBtn').textContent = 'انشر وبعت إشعار'; }
+      }, 6100);
+      return;
+    }
+    armNotify = 0;
+    $('offerSaveNotifyBtn').textContent = 'انشر وبعت إشعار';
     btn.disabled = true;
     err.hidden = true;
     var file = $('offerImage').files && $('offerImage').files[0];
@@ -203,7 +218,16 @@
   }
 
   function deleteOffer(id) {
-    if (!confirm('هتحذف العرض ده نهائي. متأكد؟')) return;
+    if (Date.now() > armDelete) {
+      armDelete = Date.now() + 6000;
+      var row = document.querySelector('[data-del="' + id + '"]');
+      if (row) {
+        row.textContent = 'متأكد؟';
+        setTimeout(function () { if (row) row.textContent = 'حذف'; armDelete = 0; }, 6100);
+      }
+      return;
+    }
+    armDelete = 0;
     api('/api/offers?id=' + id + '&token=' + encodeURIComponent(token), { method: 'DELETE' })
       .then(loadOffers)
       .catch(function (e) { alert('فشل الحذف: ' + e.message); });
