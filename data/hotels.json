@@ -1424,6 +1424,61 @@
    "price_to": null,
    "price_note": null,
    "img": "assets/hotels-page/cleopatra-luxury-resort-makadi.webp"
+  },
+  {
+   "id": "tropitel-sahl-hasheesh",
+   "ar": "تروبيتال سهل حشيش",
+   "en": "Tropitel Sahl Hasheesh",
+   "city": "hurghada",
+   "img": "assets/hotels-page/tropitel-sahl-hasheesh.webp",
+   "src_url": "https://www.tropitelhotels.com/tropitel-sahl-hasheesh",
+   "price_from": 11000,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "caribbean-world-soma-bay",
+   "ar": "كاربيان سوما باي",
+   "en": "Caribbean World Soma Bay",
+   "city": "hurghada",
+   "img": "assets/hotels-page/caribbean-world-soma-bay.webp",
+   "src_url": "https://caribbeanworldresorts.com/",
+   "price_from": 9700,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "sea-star-beau-rivage",
+   "ar": "سي ستار بوريفاج",
+   "en": "Sea Star Beau Rivage",
+   "city": "hurghada",
+   "img": "assets/hotels-page/sea-star-beau-rivage.webp",
+   "src_url": "https://seastarbeaurivage.com/",
+   "price_from": 5400,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "amwaj-oyoun-aqua-park",
+   "ar": "أمواج عيون أكوا بارك",
+   "en": "Amwaj Oyoun Aqua Park Resort",
+   "city": "sharm",
+   "img": "assets/hotels-page/amwaj-oyoun-aqua-park.webp",
+   "src_url": "https://amwajoyoun.com/",
+   "price_from": 6000,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "seven-seas-jolie-bay",
+   "ar": "سيفن سيز جولي باي",
+   "en": "Seven Seas Jolie Bay",
+   "city": "hurghada",
+   "img": "assets/hotels-page/seven-seas-jolie-bay.webp",
+   "src_url": "https://sevenseashotels.com/hotels/seven-seas-jolie-bay",
+   "price_from": 9680,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   }
  ]
 }
