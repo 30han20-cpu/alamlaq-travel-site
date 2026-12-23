@@ -67,6 +67,19 @@
 </section>
 
 <main id="main">
+  <section class="notify-strip" id="notifyStrip" hidden aria-label="تفعيل الإشعارات">
+    <div class="wrap notify-inner">
+      <div class="notify-text">
+        <strong>عايز تعرف أول واحد؟</strong>
+        <span id="notifyMsg">فعّل الإشعارات، ووصلك خبر أول ما ننزل أسعار فنادق جديدة أو عرض جديد.</span>
+      </div>
+      <div class="notify-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-push-enable>فعّل الإشعارات</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-push-dismiss>مش دلوقتي</button>
+      </div>
+    </div>
+  </section>
+
   <section class="hero" id="top">
     <div class="wrap hero-inner">
       <p class="eyebrow">تأشيرات · طيران · فنادق · عمرة وحج</p>
@@ -212,6 +225,14 @@
     </div>
   </section>
 
+  <section class="section" id="offers" hidden aria-labelledby="offersTitle">
+    <div class="wrap">
+      <p class="eyebrow">من عندنا</p>
+      <h2 id="offersTitle">عروض وآخر الأخبار</h2>
+      <div class="offers-grid" id="offersGrid"></div>
+    </div>
+  </section>
+
   <section class="section" id="request">
     <div class="wrap narrow">
       <header class="section-head">
@@ -311,5 +332,7 @@
 </footer>
 
 <script src="/app.js" defer></script>
+<script src="/offers.js" defer></script>
+<script src="/push-client.js" defer></script>
 </body>
 </html>

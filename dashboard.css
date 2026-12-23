@@ -80,3 +80,34 @@ button{font-family:var(--font);cursor:pointer}
 .dash-bar{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden}
 .dash-bar i{display:block;height:100%;border-radius:999px;background:var(--brand)}
 .dash-bar i.gold{background:var(--accent)}
+
+
+/* ===== إدارة العروض والإشعارات ===== */
+.dash-panel label{display:block;font-size:.88rem;font-weight:600;margin:0 0 10px}
+.dash-panel textarea{width:100%;font-family:var(--font);font-size:1rem;color:var(--text);background:var(--surface);
+  border:1px solid var(--border);border-radius:12px;padding:11px 14px;resize:vertical}
+.dash-panel label input[type=text]{margin-top:6px}
+.dash-check{display:flex!important;align-items:center;gap:8px;font-weight:600}
+.dash-check input{width:auto}
+.dash-btn-gold{background:var(--accent);border-color:var(--accent);color:#fff}
+.dash-offer-form{background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:16px}
+.dash-offer-form h3{margin:0 0 12px;font-size:1rem}
+.dash-offer-preview{max-width:220px;border-radius:12px;border:1px solid var(--border);margin:0 0 12px}
+.dash-ok{color:#2e7d4f;font-size:.9rem;margin:.5rem 0 0}
+@media (prefers-color-scheme:dark){.dash-ok{color:#8fe0a8}}
+.dash-offers{display:flex;flex-direction:column;gap:10px}
+.dash-offer-row{display:flex;align-items:center;gap:12px;border:1px solid var(--border);border-radius:12px;padding:10px}
+.dash-offer-thumb{width:64px;height:48px;flex:0 0 auto;border-radius:8px;overflow:hidden;background:var(--surface-2);
+  display:flex;align-items:center;justify-content:center}
+.dash-offer-thumb img{width:100%;height:100%;object-fit:cover}
+.dash-offer-noimg{font-size:.65rem;color:var(--muted);text-align:center;padding:2px}
+.dash-offer-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.dash-offer-main strong{font-size:.95rem}
+.dash-offer-main small{font-size:.75rem;color:var(--muted)}
+.dash-offer-actions{display:flex;gap:6px;flex-wrap:wrap}
+.dash-offer-actions .dash-btn{padding:7px 12px;font-size:.85rem}
+.dash-log{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.dash-log-row{display:flex;align-items:baseline;gap:10px;font-size:.85rem;border-top:1px solid var(--border);padding-top:6px}
+.dash-log-row span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dash-log-row b{color:var(--accent-strong)}
+.dash-log-row small{color:var(--muted);direction:ltr;unicode-bidi:isolate}

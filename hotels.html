@@ -55,6 +55,19 @@
 </header>
 
 <main id="main">
+  <section class="notify-strip" id="notifyStrip" hidden aria-label="تفعيل الإشعارات">
+    <div class="wrap notify-inner">
+      <div class="notify-text">
+        <strong>عايز تعرف أول واحد؟</strong>
+        <span id="notifyMsg">فعّل الإشعارات، ووصلك خبر أول ما ننزل أسعار فنادق جديدة أو عرض جديد.</span>
+      </div>
+      <div class="notify-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-push-enable>فعّل الإشعارات</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-push-dismiss>مش دلوقتي</button>
+      </div>
+    </div>
+  </section>
+
   <section class="hotels-hero">
     <div class="wrap">
       <p class="eyebrow">فنادق ومنتجعات في مصر</p>
@@ -97,5 +110,6 @@
   </div>
 </footer>
 <script src="/hotels.js" defer></script>
+<script src="/push-client.js" defer></script>
 </body>
 </html>

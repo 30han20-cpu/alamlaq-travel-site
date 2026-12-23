@@ -85,8 +85,71 @@
     </div>
   </section>
 
+  <section class="dash-panel" id="offersPanel" hidden>
+    <div class="dash-panel-head">
+      <h2>العروض والبوستات <span class="dash-count" id="offersCount"></span></h2>
+      <div class="dash-tools">
+        <button type="button" class="dash-btn" id="offerNewBtn">عرض جديد</button>
+      </div>
+    </div>
+    <p class="dash-sub">اكتب عرض أو خبر، ارفع صورة لو حابب، واختار يظهر على الموقع. زرار «انشر وبعت إشعار» بينشر ويبعت لكل المشتركين مرة واحدة.</p>
+
+    <div class="dash-offer-form" id="offerForm" hidden>
+      <h3 id="offerFormTitle">عرض جديد</h3>
+      <label>العنوان
+        <input id="offerTitle" type="text" maxlength="120" placeholder="مثال: عرض الغردقة — ٣ ليالي إقامة كاملة">
+      </label>
+      <label>النص
+        <textarea id="offerBody" rows="3" maxlength="3000" placeholder="تفاصيل العرض أو الخبر…"></textarea>
+      </label>
+      <label>صورة (اختياري)
+        <input id="offerImage" type="file" accept="image/*">
+      </label>
+      <img id="offerCurrentImg" class="dash-offer-preview" alt="" hidden>
+      <label>لينك (اختياري)
+        <input id="offerLink" type="text" maxlength="500" placeholder="/hotels.html أو https://wa.me/...">
+      </label>
+      <label class="dash-check"><input id="offerVisible" type="checkbox" checked> يظهر على الموقع</label>
+      <div class="dash-tools">
+        <button type="button" class="dash-btn" id="offerSaveBtn">حفظ</button>
+        <button type="button" class="dash-btn dash-btn-gold" id="offerSaveNotifyBtn">انشر وبعت إشعار</button>
+        <button type="button" class="dash-btn dash-btn-ghost" id="offerCancelBtn">إلغاء</button>
+      </div>
+      <p class="dash-err" id="offerErr" hidden></p>
+    </div>
+
+    <p class="dash-ok" id="offersNote" hidden></p>
+    <div class="dash-offers" id="offersList"></div>
+    <p class="dash-empty" id="offersEmpty" hidden>لسه مفيش عروض. ابدأ بـ «عرض جديد».</p>
+  </section>
+
+  <section class="dash-panel" id="pushPanel" hidden>
+    <div class="dash-panel-head">
+      <h2>إشعارات الويب <span class="dash-count" id="pushCount">—</span></h2>
+      <div class="dash-tools">
+        <button type="button" class="dash-btn dash-btn-ghost" id="pushRefreshBtn">تحديث</button>
+      </div>
+    </div>
+    <p class="dash-sub">اكتب إشعار حر (عنوان + نص + لينك) وابعته لكل اللي فعّلوا الإشعارات. أسعار الفنادق بتتبعت لوحدها أول ما data/hotels.json يتحدّث.</p>
+    <label>عنوان الإشعار
+      <input id="pushTitle" type="text" maxlength="120" placeholder="مثال: أسعار الفنادق اتحدثت">
+    </label>
+    <label>نص الإشعار
+      <textarea id="pushBody" rows="2" maxlength="400" placeholder="شوف أحدث الأسعار على صفحة الفنادق."></textarea>
+    </label>
+    <label>اللينك
+      <input id="pushUrl" type="text" maxlength="500" placeholder="/hotels.html">
+    </label>
+    <div class="dash-tools">
+      <button type="button" class="dash-btn" id="pushSendBtn">ابعت لكل المشتركين</button>
+    </div>
+    <p class="dash-ok" id="pushStatus"></p>
+    <div class="dash-log" id="pushLog"></div>
+  </section>
+
 </main>
 
 <script src="/dashboard.js" defer></script>
+<script src="/dashboard-admin.js" defer></script>
 </body>
 </html>

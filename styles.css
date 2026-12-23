@@ -229,3 +229,37 @@ p{margin:0 0 1rem}
 .site-banner picture{display:block}
 .site-banner img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow)}
 @media (max-width:700px){.site-banner{padding:.7rem 0 0}.site-banner img{border-radius:12px}}
+
+
+/* ===== شريط تفعيل الإشعارات ===== */
+.notify-strip{background:var(--brand);color:#fff;border-bottom:1px solid rgba(255,255,255,.18)}
+.notify-strip[hidden]{display:none}
+.notify-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:12px;flex-wrap:wrap}
+.notify-text{display:flex;flex-direction:column;line-height:1.5;min-width:220px;flex:1}
+.notify-text strong{font-size:1rem}
+.notify-text span{font-size:.88rem;opacity:.9}
+.notify-actions{display:flex;gap:8px;flex-wrap:wrap}
+.notify-strip .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.notify-strip .btn-primary.is-on{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.notify-strip .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+@media (prefers-color-scheme:dark){.notify-strip{background:#0f3b5a}}
+@media (max-width:560px){.notify-inner{flex-direction:column;align-items:stretch}.notify-actions .btn{flex:1}}
+
+/* توست بيظهر لما إشعار يوصل والموقع مفتوح */
+.push-toast{position:fixed;inset-inline:16px;bottom:18px;z-index:80;background:var(--surface);color:var(--text);
+  border:1px solid var(--border);border-radius:14px;box-shadow:0 12px 34px rgba(16,32,44,.22);
+  padding:12px 16px;display:flex;flex-direction:column;gap:2px;transform:translateY(140%);transition:transform .35s ease}
+.push-toast.is-on{transform:translateY(0)}
+.push-toast b{font-size:.95rem}
+.push-toast span{font-size:.85rem;color:var(--muted)}
+
+/* ===== قسم العروض ===== */
+.offers-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:18px}
+.offer-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.offer-media{aspect-ratio:16/10;background:var(--surface-2)}
+.offer-media img{width:100%;height:100%;object-fit:cover}
+.offer-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.offer-body h3{margin:0;font-size:1.08rem}
+.offer-body p{margin:0;font-size:.93rem;color:var(--muted);line-height:1.7}
+.offer-cta{margin-top:auto;padding-top:10px;font-weight:700;font-size:.92rem}
