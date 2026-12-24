@@ -1479,6 +1479,50 @@
    "price_from": 9680,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "sea-gull-beach-resort",
+   "ar": "سي جل بيتش ريزورت",
+   "en": "Sea Gull Beach Resort",
+   "city": "hurghada",
+   "img": "assets/hotels-page/sea-gull-beach-resort.webp",
+   "src_url": "https://hurghadaseagull.com/",
+   "price_from": 9600,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "premier-le-reve-hotel-spa",
+   "ar": "بيرمير لو ريف هوتيل آند سبا",
+   "en": "Premier Le Reve Hotel & Spa",
+   "city": "hurghada",
+   "img": "assets/hotels-page/premier-le-reve-hotel-spa.webp",
+   "src_url": "https://premieregypthotels.com/en/premier-le-reve/",
+   "price_from": 14200,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "dahab-lagoon-club-resort",
+   "ar": "دهب لاجون كلوب ريزورت",
+   "en": "Dahab Lagoon Club Resort",
+   "city": "dahab",
+   "img": "assets/hotels-page/dahab-lagoon-club-resort.webp",
+   "src_url": "https://dahablagoon.com/",
+   "price_from": 5900,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
+  },
+  {
+   "id": "imperial-shams-abu-soma",
+   "ar": "إمبريال شمس أبو سوما",
+   "en": "Imperial Shams Abu Soma",
+   "city": "hurghada",
+   "img": "assets/hotels-page/imperial-shams-abu-soma.webp",
+   "src_url": "https://shamshotels.com/imperial-shams/",
+   "price_from": 8700,
+   "price_to": null,
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   }
  ]
 }
