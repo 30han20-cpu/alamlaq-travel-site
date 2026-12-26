@@ -17,7 +17,7 @@ function parsePush(event) {
     title: data.title || 'العملاق ترافيل',
     body: data.body || 'في جديد على موقع العملاق ترافيل.',
     url: data.url || '/',
-    icon: data.icon || '/assets/icon-192.png',
+    icon: data.icon || '/icon-192.png',
     tag: data.tag || undefined
   };
 }
@@ -28,7 +28,7 @@ self.addEventListener('push', function (event) {
     await self.registration.showNotification(p.title, {
       body: p.body,
       icon: p.icon,
-      badge: '/assets/icon-192.png',
+      badge: '/icon-192.png',
       lang: 'ar',
       dir: 'rtl',
       tag: p.tag,

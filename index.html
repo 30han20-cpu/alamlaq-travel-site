@@ -10,10 +10,13 @@
 
 <link rel="canonical" href="https://alamlaq-travel-site.vercel.app/">
 <link rel="manifest" href="/manifest.json?v=20261226-icon">
-<link rel="icon" href="/travel-favicon.ico" sizes="32x32 48x48" type="image/x-icon">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/icon-180.png">
-<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#071726">
 <meta name="apple-mobile-web-app-title" content="العملاق ترافيل">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script src="/pwa-install.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="العملاق ترافيل">
 <meta property="og:title" content="العملاق ترافيل | سفر وسياحة">
@@ -335,5 +338,9 @@
 <script src="/app.js" defer></script>
 <script src="/offers.js" defer></script>
 <script src="/push-client.js" defer></script>
+<div id="pwa-install-wrap" class="pwa-install-wrap" hidden>
+  <button id="pwa-install-btn" class="pwa-install-btn" type="button">ثبّت التطبيق</button>
+  <p id="pwa-install-hint" class="pwa-install-hint" role="status" aria-live="polite" hidden>على iPhone: اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».</p>
+</div>
 </body>
 </html>
