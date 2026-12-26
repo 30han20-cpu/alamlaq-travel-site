@@ -106,6 +106,34 @@
     </div>
   </section>
 
+  <!-- app-download -->
+<section class="apkbar" id="app-download" aria-label="تطبيق أندرويد">
+  <div class="apkbar-in">
+    <span class="apkbar-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 8h10a1 1 0 0 1 1 1v8a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a1 1 0 0 1 1-1Zm-2 .5V17a1 1 0 0 0 2 0V8.5a1 1 0 0 0-2 0Zm12 0V17a1 1 0 0 0 2 0V8.5a1 1 0 0 0-2 0ZM9 3.6 8.3 2.4a.4.4 0 0 1 .7-.4l.8 1.3A6.4 6.4 0 0 1 12 3c.8 0 1.5.1 2.2.3l.8-1.3a.4.4 0 0 1 .7.4L15 3.6A5.6 5.6 0 0 1 17.8 7H6.2A5.6 5.6 0 0 1 9 3.6Z"/></svg></span>
+    <div class="apkbar-tx">
+      <b>تطبيق العملاق ترافيل</b>
+      <span>نزّل التطبيق على موبايلك الأندرويد وافتح الموقع بضغطة واحدة</span>
+    </div>
+    <a class="apkbar-btn" href="/app.apk" download>حمّل التطبيق (أندرويد)</a>
+  </div>
+</section>
+<style>
+.apkbar{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0}
+.apkbar-ic{background:var(--brand-soft);color:var(--accent)}
+.apkbar-tx b{color:var(--text)}
+.apkbar-tx span{color:var(--muted)}
+.apkbar-btn{background:var(--btn-bg);color:var(--btn-fg)}
+
+.apkbar-in{max-width:1100px;margin:0 auto;padding:0 18px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center}
+.apkbar-ic{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px}
+.apkbar-tx b{display:block;font-size:16.5px;font-weight:800}
+.apkbar-tx span{display:block;font-size:13px;margin-top:3px}
+.apkbar-btn{display:inline-block;font-weight:800;font-size:15px;padding:12px 24px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:filter .15s}
+.apkbar-btn:hover{filter:brightness(1.09)}
+@media(max-width:560px){.apkbar-in{flex-direction:column;gap:10px}.apkbar-btn{width:100%;text-align:center}}
+
+</style>
+
   <section class="section" id="services">
     <div class="wrap">
       <header class="section-head">
