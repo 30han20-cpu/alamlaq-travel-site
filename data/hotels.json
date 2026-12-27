@@ -365,7 +365,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-sharm-resort.webp",
    "src_url": "https://www.pickalbatros.com/albatros-sharm-resort-sharm-el-sheikh",
-   "price_from": 8250,
+   "price_from": 8165,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -376,7 +376,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-alf-leila-wa-leila.webp",
    "src_url": "https://www.pickalbatros.com/alf-leila-wa-leila-resort-neverland-hurghada",
-   "price_from": 8700,
+   "price_from": 8607.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -398,7 +398,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-aqua-blu-neverland.webp",
    "src_url": "https://www.pickalbatros.com/aqua-blu-resort-sharm-el-sheikh",
-   "price_from": 9100,
+   "price_from": 9050,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -420,7 +420,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-aqua-park-resort-sharm.webp",
    "src_url": "https://www.pickalbatros.com/aqua-park-resort-sharm-el-sheikh",
-   "price_from": 9950,
+   "price_from": 9935,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -442,7 +442,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/beach-albatros-resort.webp",
    "src_url": "https://www.pickalbatros.com/beach-albatros-resort-hurghada",
-   "price_from": 9100,
+   "price_from": 9050,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -453,7 +453,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-blu-spa-resort.webp",
    "src_url": "https://www.pickalbatros.com/blu-spa-resort-hurghada",
-   "price_from": 9950,
+   "price_from": 9935,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -464,7 +464,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-citadel-resort-sahl-hasheesh.webp",
    "src_url": "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh",
-   "price_from": 9550,
+   "price_from": 9492.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -486,7 +486,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-dana-beach-resort.webp",
    "src_url": "https://www.pickalbatros.com/dana-beach-resort-hurghada",
-   "price_from": 9550,
+   "price_from": 9492.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -497,7 +497,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-golf-beach-resort.webp",
    "src_url": "https://www.pickalbatros.com/golf-beach-resort",
-   "price_from": 8700,
+   "price_from": 8655,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -508,7 +508,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-jungle-aqua-park.webp",
    "src_url": "https://www.pickalbatros.com/jungle-aqua-park-resort-neverland-hurghada",
-   "price_from": 10400,
+   "price_from": 10377.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -519,7 +519,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-laguna-club-resort-sharm-el-sheik.webp",
    "src_url": "https://www.pickalbatros.com/laguna-club-resort-sharm-el-sheikh",
-   "price_from": 8250,
+   "price_from": 8607.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -530,7 +530,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-laguna-vista-resort.webp",
    "src_url": "https://www.pickalbatros.com/laguna-vista-hotel-sharm-el-sheikh",
-   "price_from": 9950,
+   "price_from": 9935,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -552,7 +552,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/albatros-makadi-resort.webp",
    "src_url": "https://www.pickalbatros.com/makadi-resort",
-   "price_from": 9550,
+   "price_from": 9492.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -574,7 +574,7 @@
    "city": "marsa-alam",
    "img": "assets/hotels-page/pickalbatros-palace-hotel-port-ghalib.webp",
    "src_url": "https://www.pickalbatros.com/palace-hotel-port-ghalib",
-   "price_from": 10050,
+   "price_from": 10435,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -585,7 +585,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-palace-resort.webp",
    "src_url": "https://www.pickalbatros.com/palace-resort-hurghada",
-   "price_from": 9100,
+   "price_from": 9050,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -596,7 +596,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-palace-resort-sharm.webp",
    "src_url": "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh",
-   "price_from": 9950,
+   "price_from": 9935,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -618,7 +618,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-royal-grand-resort.webp",
    "src_url": "https://www.pickalbatros.com/royal-grand-resort-sharm-el-sheikh",
-   "price_from": 8700,
+   "price_from": 8607.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -629,7 +629,7 @@
    "city": "sharm",
    "img": "assets/hotels-page/pickalbatros-royal-moderna-resort.webp",
    "src_url": "https://www.pickalbatros.com/royal-moderna-resort-sharm-el-sheikh",
-   "price_from": 9100,
+   "price_from": 9050,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -651,7 +651,7 @@
    "city": "marsa-alam",
    "img": "assets/hotels-page/pickalbatros-sea-world-resort.webp",
    "src_url": "https://www.pickalbatros.com/sea-world-resort-marsa-alam",
-   "price_from": 9600,
+   "price_from": 9990,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -695,7 +695,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-white-beach-resort.webp",
    "src_url": "https://www.pickalbatros.com/white-beach-resort-hurghada",
-   "price_from": 10400,
+   "price_from": 10377.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -849,7 +849,7 @@
    "city": "sokhna",
    "img": "assets/hotels-page/tolip-resort-el-galala-heights.webp",
    "src_url": "https://tolipgroup.com/tolip-resort-el-galala-heights/",
-   "price_from": 4400,
+   "price_from": 4420,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -860,7 +860,7 @@
    "city": "sokhna",
    "img": "assets/hotels-page/tolip-resort-el-galala-hills.webp",
    "src_url": "https://tolipgroup.com/tolip-resort-el-galala-hills/",
-   "price_from": 5000,
+   "price_from": 5001.5,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -871,7 +871,7 @@
    "city": "sokhna",
    "img": "assets/hotels-page/tolip-resort-el-galala-majestic.webp",
    "src_url": "https://tolipgroup.com/tolip-resort-el-galala-majestic/",
-   "price_from": 5200,
+   "price_from": 5492,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1025,7 +1025,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/royal-makadi-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 12350,
+   "price_from": 11414,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1036,7 +1036,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/garden-beach-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 12170,
+   "price_from": 10969,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1069,7 +1069,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/aqua-joy-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 9650,
+   "price_from": 9189,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1102,7 +1102,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/alora-aqua-park-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 9200,
+   "price_from": 9011,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1113,7 +1113,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/solara-aqua-park-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 9200,
+   "price_from": 8655,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1124,7 +1124,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/serano-aqua-park-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 9200,
+   "price_from": 9110,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1135,7 +1135,7 @@
    "city": "hurghada",
    "img": "assets/hotels-page/azalea-aqua-park-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": 9200,
+   "price_from": 9110,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1322,7 +1322,7 @@
    "city": "sokhna",
    "img": "assets/hotels-page/stella-di-mare-sea-club.webp",
    "src_url": "",
-   "price_from": 3700,
+   "price_from": 3960,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1355,7 +1355,7 @@
    "city": "dahab",
    "img": "assets/hotels-page/tropitel-dahab-oasis.webp",
    "src_url": "",
-   "price_from": 4700,
+   "price_from": 4900,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
@@ -1509,7 +1509,7 @@
    "city": "dahab",
    "img": "assets/hotels-page/dahab-lagoon-club-resort.webp",
    "src_url": "https://dahablagoon.com/",
-   "price_from": 5900,
+   "price_from": 5810,
    "price_to": null,
    "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
