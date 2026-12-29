@@ -105,10 +105,6 @@
     var en = document.createElement('p');
     en.className = 'hotel-en';
     en.textContent = h.en;
-    var place = document.createElement('p');
-    place.className = 'hotel-place';
-    place.textContent = (cityAr[h.city] || '') + ' · ' + (countryAr[h.country] || '');
-
     var cta = document.createElement('a');
     cta.className = 'btn btn-primary btn-sm hotel-cta';
     cta.href = waLink(h);
@@ -118,7 +114,6 @@
 
     body.appendChild(h3);
     body.appendChild(en);
-    body.appendChild(place);
     body.appendChild(cta);
 
     art.appendChild(top);

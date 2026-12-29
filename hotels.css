@@ -27,7 +27,7 @@
 .country-field{display:flex;align-items:center;gap:.45rem;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:.5rem .9rem;box-shadow:var(--shadow);color:var(--muted)}
 .country-field select{border:0;background:transparent;color:var(--text);font:inherit;font-size:.95rem;padding:.15rem 0;outline:none;max-width:min(62vw,340px);cursor:pointer}
 .country-field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
-.hotel-world .hw-top{position:relative;min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;padding:.85rem 1.15rem;color:#fff;overflow:hidden;background:linear-gradient(135deg,hsl(var(--hw-h,205) 40% 34%),hsl(var(--hw-h,205) 46% 17%))}
+.hotel-world .hw-top{position:relative;min-height:92px;display:flex;flex-direction:column;justify-content:flex-end;padding:.85rem 1.15rem;color:#fff;overflow:hidden;background:linear-gradient(135deg,hsl(var(--hw-h,205) 40% 34%),hsl(var(--hw-h,205) 46% 17%))}
 .hotel-world .hw-top::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 12%,rgba(255,255,255,.2),transparent 46%),radial-gradient(circle at 12% 92%,rgba(255,255,255,.1),transparent 50%);pointer-events:none}
 .hw-city{position:relative;font-weight:800;font-size:1.12rem;line-height:1.2}
 .hw-country{position:relative;font-size:.78rem;opacity:.88}
