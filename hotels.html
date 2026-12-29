@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>كل الفنادق | العملاق ترافيل</title>
-<meta name="description" content="قائمة فنادق ومنتجعات في الغردقة وشرم الشيخ ومرسى علم والعين السخنة والقاهرة والإسكندرية والأقصر وأسوان ودهب والساحل الشمالي. اختار المدينة أو ابحث بالاسم، واسأل عن السعر على واتساب.">
+<meta name="description" content="قائمة فنادق ومنتجعات في مصر (الغردقة وشرم الشيخ ومرسى علم والعين السخنة والقاهرة والإسكندرية والأقصر وأسوان ودهب والساحل الشمالي) وفي ٣٩ دولة: السعودية والإمارات وقطر والكويت والبحرين وعُمان والأردن ولبنان والمغرب وتونس والجزائر، ودول الشنغن، وأمريكا. اختار الدولة والمدينة أو ابحث بالاسم، واسأل عن السعر على واتساب.">
 <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1420" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://alamlaq-travel-site.vercel.app/hotels.html">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="العملاق ترافيل">
 <meta property="og:title" content="كل الفنادق | العملاق ترافيل">
-<meta property="og:description" content="فنادق ومنتجعات في كل مدن مصر. اختار المدينة أو ابحث بالاسم واسأل عن السعر على واتساب.">
+<meta property="og:description" content="فنادق ومنتجعات في مصر و٣٩ دولة تانية. اختار الدولة والمدينة أو ابحث بالاسم واسأل عن السعر على واتساب.">
 <meta property="og:image" content="https://alamlaq-travel-site.vercel.app/assets/og.jpg">
 <meta property="og:url" content="https://alamlaq-travel-site.vercel.app/hotels.html">
 <meta property="og:locale" content="ar_EG">
@@ -70,9 +70,9 @@
 
   <section class="hotels-hero">
     <div class="wrap">
-      <p class="eyebrow">فنادق ومنتجعات في مصر</p>
+      <p class="eyebrow">فنادق ومنتجعات في مصر وحول العالم</p>
       <h1>كل الفنادق اللي بنحجزها</h1>
-      <p class="lead">اختار المدينة أو ابحث باسم الفندق، وابعتلنا التواريخ على واتساب وهنرجعلك بالعرض المتاح والسعر.</p>
+      <p class="lead">اختار الدولة والمدينة، أو ابحث باسم الفندق في كل الدول. فنادق مصر بأسعارها على الموقع، وفنادق الـ٣٩ دولة التانية بنبعتلك سعرها المتاح على واتساب حسب تواريخك.</p>
     </div>
   </section>
 
@@ -83,13 +83,18 @@
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
         <input type="search" id="hotelSearch" placeholder="ابحث باسم الفندق…" autocomplete="off" enterkeyhint="search">
       </label>
+      <label class="country-field">
+        <span class="visually-hidden">اختار الدولة</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18" stroke-linecap="round"/></svg>
+        <select id="countrySelect" aria-label="اختار الدولة"></select>
+      </label>
       <p class="result-count" id="resultCount" aria-live="polite"></p>
     </div>
     <div class="city-chips" id="cityChips" role="group" aria-label="فلتر المدينة"></div>
     <h2 class="visually-hidden" id="listTitle">قائمة الفنادق</h2>
     <div class="grid hotels-grid hotels-page-grid" id="hotelGrid"></div>
-    <p class="empty-state" id="emptyState" hidden>مفيش فندق بالاسم ده في المدينة المختارة. جرّب اسم تاني أو اختار «كل المدن».</p>
-    <p class="hotels-note">الأسعار بتختلف حسب الموسم والتواريخ وعدد الأفراد، عشان كده بنبعتلك العرض المتاح وقت الطلب.</p>
+    <p class="empty-state" id="emptyState" hidden>مفيش فندق بالاسم ده. جرّب اسم تاني، أو اختار «كل المدن» أو دولة تانية.</p>
+    <p class="hotels-note" id="hotelsNote">أسعار فنادق مصر ظاهرة على الكروت وبتتحدد نهائيًا حسب التواريخ. فنادق الدول التانية بنبعتلك سعرها المتاح على واتساب حسب الموسم والتواريخ وعدد الأفراد.</p>
   </section>
 </main>
 
