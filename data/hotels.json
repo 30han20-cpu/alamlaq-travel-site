@@ -409,9 +409,9 @@
    "city": "hurghada",
    "img": "assets/hotels-page/pickalbatros-aqua-park-resort.webp",
    "src_url": "https://www.pickalbatros.com/aqua-park-resort-hurghada",
-   "price_from": null,
+   "price_from": 13475,
    "price_to": null,
-   "price_note": null
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
   {
    "id": "pickalbatros-aqua-park-resort-sharm",
@@ -959,9 +959,9 @@
    "city": "sharm",
    "img": "assets/hotels-page/montemare-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": null,
+   "price_from": 12037,
    "price_to": null,
-   "price_note": null
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
   {
    "id": "diamond-beach-resort",
@@ -970,9 +970,9 @@
    "city": "sharm",
    "img": "assets/hotels-page/diamond-beach-resort.webp",
    "src_url": "https://www.sunrise-resorts.com/find-your-hotel",
-   "price_from": null,
+   "price_from": 12037,
    "price_to": null,
-   "price_note": null
+   "price_note": "لليلة، غرفة مزدوجة — حسب الموسم"
   },
   {
    "id": "anjum-resort",
